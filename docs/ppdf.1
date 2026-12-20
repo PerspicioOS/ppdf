@@ -1,0 +1,46 @@
+.TH PPDF 1 "dezembro de 2026" "PPDF 0.1.0" "Perspicio OS"
+.SH NOME
+ppdf \- visualizador de documentos PDF do Perspicio OS
+.SH SINOPSE
+.B ppdf
+[\fB\-\-page\fR \fInúmero\fR] [\fB\-\-new\-window\fR] [\fIarquivo.pdf\fR ...]
+.br
+.B ppdf
+\fB\-\-help\fR | \fB\-\-version\fR
+.SH DESCRIÇÃO
+O PPDF é o visualizador de PDF nativo, leve e minimalista do Perspicio OS: abas, miniaturas,
+sumário, pesquisa, seleção e cópia de texto, zoom, rotação, tela cheia, impressão, documentos
+protegidos por senha e retomada da última página lida.
+.PP
+Com o PPDF já aberto, novos arquivos abrem em abas da mesma janela.
+.SH OPÇÕES
+.TP
+.BR \-p ", " \-\-page " " \fInúmero\fR
+Abre o primeiro documento nesta página (a primeira é 1).
+.TP
+.BR \-n ", " \-\-new\-window
+Abre uma janela separada, mesmo com o PPDF já aberto.
+.TP
+.BR \-h ", " \-\-help
+Mostra a ajuda e sai.
+.TP
+.BR \-v ", " \-\-version
+Mostra a versão e sai.
+.SH ATALHOS
+Ctrl+O abrir; Ctrl+W fechar aba; Ctrl+P imprimir; Ctrl+F localizar (F3 / Shift+F3 próxima e
+anterior); Ctrl+G ir para a página; Ctrl++ / Ctrl+\- zoom; Ctrl+0 ajustar à página; Ctrl+1
+tamanho real; Ctrl+2 ajustar à largura; Ctrl+Esquerda / Ctrl+Direita girar; F9 painel
+lateral; F11 tela cheia; Ctrl+A selecionar tudo; Ctrl+C copiar; Ctrl+Tab próxima aba;
+Page Up / Page Down, Espaço, Home e End para navegar.
+.SH ARQUIVOS
+.TP
+.I ~/.config/Perspicio/PPDF.conf
+Preferências.
+.TP
+.I ~/.local/state/ppdf/history.json
+Documentos recentes e a última página lida de cada um (só neste computador).
+.SH PRIVACIDADE
+O PPDF funciona sem internet e não coleta nada. JavaScript dentro de documentos nunca é
+executado. Links externos só abrem depois de confirmação, e só endereços http, https e mailto.
+.SH LICENÇA
+MIT. A renderização usa o Qt PDF (PDFium).

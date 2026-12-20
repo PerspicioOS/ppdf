@@ -1,0 +1,22 @@
+[Desktop Entry]
+Type=Application
+Name=PPDF
+GenericName=PDF Viewer
+GenericName[pt_BR]=Visualizador de PDF
+Comment=Native, lightweight and minimalist PDF viewer for Perspicio OS
+Comment[pt_BR]=Visualizador de documentos PDF do Perspicio OS
+Exec=ppdf %F
+TryExec=ppdf
+Icon=ppdf
+Terminal=false
+StartupNotify=true
+StartupWMClass=ppdf
+Categories=Office;Viewer;
+Keywords=pdf;document;viewer;reader;print;documento;visualizador;leitor;imprimir;
+MimeType=application/pdf;application/x-pdf;
+Actions=NewWindow;
+
+[Desktop Action NewWindow]
+Name=New Window
+Name[pt_BR]=Nova janela
+Exec=ppdf --new-window

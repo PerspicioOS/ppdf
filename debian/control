@@ -1,0 +1,54 @@
+Source: ppdf
+Section: text
+Priority: optional
+Maintainer: Perspicio OS <contato@perspicio.invalid>
+Build-Depends: debhelper-compat (= 13),
+               cmake (>= 3.21),
+               ninja-build,
+               qt6-base-dev (>= 6.7),
+               qt6-declarative-dev (>= 6.7),
+               qt6-declarative-dev-tools (>= 6.7),
+               qt6-pdf-dev (>= 6.7),
+               qml6-module-perspicio-ui (>= 0.1.0),
+               qml6-module-qtquick,
+               qml6-module-qtquick-controls,
+               qml6-module-qtquick-layouts,
+               qml6-module-qtquick-window,
+               qml6-module-qtquick-templates,
+               qml6-module-qtqml-workerscript,
+               qml6-module-qtquick-dialogs
+Standards-Version: 4.7.0
+Rules-Requires-Root: no
+Homepage: https://github.com/PerspicioOS/ppdf
+Vcs-Git: https://github.com/PerspicioOS/ppdf.git
+
+Package: ppdf
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends},
+         qml6-module-qtquick,
+         qml6-module-qtquick-controls,
+         qml6-module-qtquick-layouts,
+         qml6-module-qtquick-window,
+         qml6-module-qtquick-templates,
+         qml6-module-qtqml-workerscript,
+         qml6-module-qtquick-dialogs,
+         qml6-module-perspicio-ui (>= 0.1.0),
+         qml6-module-perspicio-ui (<< 0.2~),
+         qt6-svg-plugins
+Recommends: breeze-icon-theme, xdg-utils
+Description: PPDF - visualizador de PDF do Perspicio OS
+ Visualizador de documentos PDF nativo, leve e minimalista do Perspicio OS,
+ feito em C++ com Qt 6. Abas, miniaturas, sumário, pesquisa, seleção e
+ cópia de texto, zoom, ajustar à largura ou à página, rolagem contínua,
+ rotação, tela cheia, impressão, documentos protegidos por senha e
+ retomada da última página lida. Renderiza só as páginas visíveis, em
+ segundo plano e com cache limitado, para continuar leve com documentos
+ extensos e digitalizados. Visual Liquid Glass do Perspicio, tema claro e
+ escuro automático.
+ .
+ Sem telemetria, sem rastreamento, funciona sem internet. Nunca executa
+ JavaScript dos documentos e pergunta antes de abrir links externos. A
+ leitura e a renderização usam o Qt PDF (PDFium); a aparência vem do
+ Perspicio UI (qml6-module-perspicio-ui). Instalar o PPDF não remove nem
+ substitui outros visualizadores (como o Okular) e não muda o aplicativo
+ padrão para PDF.

@@ -1,0 +1,16 @@
+ppdf (0.1.0) unstable; urgency=medium
+
+  * Primeira versão do PPDF, o visualizador de PDF do Perspicio OS.
+  * Leitura e renderização com o Qt PDF (PDFium), em segundo plano, só das
+    páginas visíveis, com cache limitado.
+  * Abas, miniaturas, sumário, pesquisa (sem diferenciar maiúsculas e
+    acentos), seleção e cópia de texto, ir para a página, zoom, ajustar à
+    largura e à página, rolagem contínua, rotação, tela cheia, impressão.
+  * Documentos protegidos por senha; retomada da última página lida;
+    documentos recentes com opção de limpar o histórico.
+  * Links externos só com confirmação (http, https e mailto); JavaScript
+    dos documentos nunca é executado.
+  * Integração: .desktop, tipo MIME application/pdf, AppStream, ícone,
+    manual, linha de comando com janela única.
+
+ -- Perspicio OS <contato@perspicio.invalid>  Sun, 20 Dec 2026 20:00:00 -0300

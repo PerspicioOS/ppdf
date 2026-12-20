@@ -1,0 +1,11 @@
+build/
+build-*/
+obj-*/
+debian/.debhelper/
+debian/ppdf/
+debian/files
+debian/*.log
+debian/*.substvars
+debian/debhelper-build-stamp
+*.user
+testpdfs/

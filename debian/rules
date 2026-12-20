@@ -1,0 +1,11 @@
+#!/usr/bin/make -f
+
+%:
+	dh $@ --buildsystem=cmake+ninja
+
+override_dh_auto_configure:
+	dh_auto_configure -- -DCMAKE_BUILD_TYPE=Release -DPPDF_BUILD_TESTS=ON
+
+# Testes automáticos sem tela (plataforma "offscreen", renderização por software)
+override_dh_auto_test:
+	QT_QPA_PLATFORM=offscreen QT_QUICK_BACKEND=software HOME=$$(mktemp -d) dh_auto_test --no-parallel

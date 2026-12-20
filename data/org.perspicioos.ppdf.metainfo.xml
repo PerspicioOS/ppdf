@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Copyright (c) 2026 Perspicio OS -->
+<component type="desktop-application">
+  <id>org.perspicioos.ppdf</id>
+  <metadata_license>MIT</metadata_license>
+  <project_license>MIT</project_license>
+  <name>PPDF</name>
+  <summary>Native, lightweight and minimalist PDF viewer for Perspicio OS</summary>
+  <summary xml:lang="pt-BR">Visualizador de PDF nativo, leve e minimalista do Perspicio OS</summary>
+  <developer id="org.perspicioos">
+    <name>Perspicio OS</name>
+  </developer>
+  <description>
+    <p>
+      PPDF is the PDF viewer of Perspicio OS: it opens fast, keeps the document in the
+      spotlight and stays light even with long or scanned documents. It has the Liquid Glass
+      look of Perspicio OS.
+    </p>
+    <p xml:lang="pt-BR">
+      O PPDF é o visualizador de PDF do Perspicio OS: abre rápido, deixa o documento em
+      destaque e continua leve mesmo com documentos extensos ou digitalizados. Tem o visual
+      Liquid Glass do Perspicio OS.
+    </p>
+    <ul>
+      <li>Tabs, thumbnails, table of contents, search, text selection and copy</li>
+      <li xml:lang="pt-BR">Abas, miniaturas, sumário, pesquisa, seleção e cópia de texto</li>
+      <li>Zoom, fit to width or page, rotation, full screen and printing</li>
+      <li xml:lang="pt-BR">Zoom, ajustar à largura ou à página, rotação, tela cheia e impressão</li>
+      <li>Password-protected documents; resumes at the last page read</li>
+      <li xml:lang="pt-BR">Documentos protegidos por senha; continua da última página lida</li>
+      <li>Never runs JavaScript from documents; asks before opening links</li>
+      <li xml:lang="pt-BR">Nunca executa JavaScript dos documentos; pergunta antes de abrir links</li>
+      <li>No telemetry, no tracking, works offline</li>
+      <li xml:lang="pt-BR">Sem telemetria, sem rastreamento, funciona sem internet</li>
+    </ul>
+  </description>
+  <launchable type="desktop-id">ppdf.desktop</launchable>
+  <url type="homepage">https://github.com/PerspicioOS/ppdf</url>
+  <url type="vcs-browser">https://github.com/PerspicioOS/ppdf</url>
+  <provides>
+    <binary>ppdf</binary>
+    <mediatype>application/pdf</mediatype>
+  </provides>
+  <categories>
+    <category>Office</category>
+    <category>Viewer</category>
+  </categories>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="0.1.0" date="2026-12-20">
+      <description>
+        <p>First version.</p>
+        <p xml:lang="pt-BR">Primeira versão.</p>
+      </description>
+    </release>
+  </releases>
+</component>
