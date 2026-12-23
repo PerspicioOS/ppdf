@@ -1,6 +1,6 @@
 # PPDF — Perspicio PDF
 
-Visualizador de documentos PDF nativo, leve e minimalista do **Perspicio OS** (versão 0.1.0).
+Visualizador de documentos PDF nativo, leve e minimalista do **Perspicio OS** (versão 0.1.1).
 C++17, Qt 6, QML, Qt PDF e Perspicio UI. Licença MIT.
 
 ![PPDF](docs/images/ppdf-principal.png)
@@ -29,7 +29,7 @@ Depois, na pasta do PPDF:
 
 ```sh
 ./build-deb.sh                          # instala as dependências de compilação e gera o .deb
-sudo apt install ../ppdf_0.1.0_amd64.deb
+sudo apt install ../ppdf_0.1.1_amd64.deb
 ```
 
 Instalar o PPDF **não** muda o aplicativo padrão para PDF e **não** remove o Okular. Para
