@@ -94,6 +94,8 @@ public:
     // Onde a leitura parou (restaurado ao voltar para a aba e ao reabrir o arquivo)
     int initialPage() const { return m_initialPage; }
     void setInitialPage(int page) { m_initialPage = page; }
+    // Vai para a página num documento que já está numa aba ("ppdf --page" com o PPDF aberto)
+    void requestPage(int page);
     struct ViewState
     {
         bool valid = false;
@@ -105,6 +107,7 @@ public:
     void setViewState(const ViewState &s) { m_view = s; }
 
 signals:
+    void pageRequested(int page);
     void stateChanged();
     void currentPageChanged();
     void zoomChanged();

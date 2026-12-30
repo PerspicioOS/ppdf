@@ -219,6 +219,37 @@ private slots:
         QCOMPARE(m.recentFiles().size(), 0);
     }
 
+    void pageInOpenDocument()       // "ppdf --page" com o documento já numa aba
+    {
+        QTemporaryDir dir;
+        History history(dir.filePath(QStringLiteral("h.json")));
+        DocumentManager m(&history);
+        const QString path = kData + QStringLiteral("/sample.pdf");
+        Document *d = m.openFile(path);
+        QCOMPARE(m.openFile(path, 2), d);                 // ainda abrindo
+        QTRY_COMPARE(d->state(), QStringLiteral("ready"));
+        QCOMPARE(d->currentPage(), 2);
+        Document::ViewState saved;
+        saved.valid = true;
+        saved.page = 1;
+        d->setViewState(saved);
+        m.openFile(kData + QStringLiteral("/javascript.pdf"));
+        QSignalSpy requested(d, &Document::pageRequested);
+        QCOMPARE(m.openFile(path), d);                    // sem página: fica onde estava
+        QCOMPARE(requested.count(), 0);
+        QVERIFY(d->viewState().valid);
+        QCOMPARE(m.openFile(path, 7), d);
+        QCOMPARE(m.current(), d);
+        QCOMPARE(requested.count(), 1);
+        QCOMPARE(requested.at(0).at(0).toInt(), 7);
+        QCOMPARE(d->currentPage(), 7);
+        QCOMPARE(d->initialPage(), 7);
+        QVERIFY(!d->viewState().valid);
+        m.openFile(path, 999);                            // além do fim: a última
+        QCOMPARE(d->currentPage(), 11);
+        QCOMPARE(m.count(), 2);
+    }
+
     void linkSafety()
     {
         PpdfApp app;

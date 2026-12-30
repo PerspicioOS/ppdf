@@ -73,10 +73,12 @@ Document *DocumentManager::openFile(const QString &pathOrUrl, int page)
     const QString path = QDir::cleanPath(QFileInfo(toPath(pathOrUrl)).absoluteFilePath());
     if (path.isEmpty())
         return nullptr;
-    // Já aberto: só muda para a aba
+    // Já aberto: muda para a aba e, se foi pedida, para a página
     for (int i = 0; i < m_docs.size(); ++i) {
         if (m_docs[i]->filePath() == path) {
             setCurrentIndex(i);
+            if (page >= 0)
+                m_docs[i]->requestPage(page);
             return m_docs[i];
         }
     }

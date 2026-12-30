@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.2 — 2026-12-30
+
+- O `.desktop` declara `X-Perspicio-OpenPage=true`: outros aplicativos ficam sabendo que podem pedir uma página com `--page=<número>`. A opção em si já existia.
+- `ppdf --page=<número>` agora vai para a página também quando o documento já está aberto. Antes só trocava para a aba dele.
+
 ## 0.1.1 — 2026-12-23
 
 - Automated Debian builds and cryptographically verified build provenance.

@@ -47,6 +47,7 @@ Item {
     Connections {
         target: pane.document
         function onStateChanged() { if (pane.ready) { pane.restoreLater(); pane.focusView() } }
+        function onPageRequested(page) { pane.goToPage(page) }
     }
 
     // ---------- Navegação ----------

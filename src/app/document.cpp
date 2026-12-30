@@ -143,6 +143,17 @@ void Document::finishLoad(int error)
     emit loaded();
 }
 
+void Document::requestPage(int page)
+{
+    m_initialPage = std::max(0, page);
+    if (m_state != QLatin1String("ready"))
+        return;                      // vale quando terminar de abrir (o limite é conferido lá)
+    m_initialPage = std::min(m_initialPage, pageCount() - 1);
+    m_view = {};                     // a posição guardada da aba não vence o pedido
+    setCurrentPage(m_initialPage);
+    emit pageRequested(m_initialPage);
+}
+
 void Document::unlock(const QString &password)
 {
     if (m_state != QLatin1String("password"))

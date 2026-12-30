@@ -42,5 +42,5 @@ ppdf_app_test(tst_print)
 
 # Linha de comando (--help, --version, erros) do executável de verdade
 add_test(NAME tst_cli COMMAND ${CMAKE_COMMAND}
-         -DPPDF=$<TARGET_FILE:ppdf> -DVERSION=${PROJECT_VERSION}
+         -DPPDF=$<TARGET_FILE:ppdf> -DVERSION=${PROJECT_VERSION} -DDESKTOP=${PROJECT_SOURCE_DIR}/data/ppdf.desktop
          -P ${CMAKE_CURRENT_SOURCE_DIR}/tst_cli.cmake)

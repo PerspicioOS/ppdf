@@ -14,6 +14,7 @@ StartupWMClass=ppdf
 Categories=Office;Viewer;
 Keywords=pdf;document;viewer;reader;print;documento;visualizador;leitor;imprimir;
 MimeType=application/pdf;application/x-pdf;
+X-Perspicio-OpenPage=true
 Actions=NewWindow;
 
 [Desktop Action NewWindow]

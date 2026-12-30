@@ -47,6 +47,12 @@
   </categories>
   <content_rating type="oars-1.1"/>
   <releases>
+    <release version="0.1.2" date="2026-12-30">
+      <description>
+        <p>Goes to the requested page also when the document is already open.</p>
+        <p xml:lang="pt-BR">Vai para a página pedida também quando o documento já está aberto.</p>
+      </description>
+    </release>
     <release version="0.1.1" date="2026-12-23"/>
     <release version="0.1.0" date="2026-12-20">
       <description>
